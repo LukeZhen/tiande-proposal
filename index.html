@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天德道院期末提案</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;900&family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a short proposal for five classmates, calm and scannable
+   IDEA the temple's own lacquered couplet boards: black boards, gold vertical characters, vermilion seals
+   PICTURE a row of couplet boards for the chosen items, embedded and target words lit in vermilion
+   COLOUR paper white ground, lacquer black band, gold #d9ad4a, vermilion #b3261e
+   TYPE Noto Serif TC 900 display + Noto Sans TC text
+   LAYOUT title and ask across the top, board wall full width beneath, then ruled sections; phone stacks, boards scroll sideways */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141110);--ink:light-dark(#1b1614,#efe7df);--mute:light-dark(#6b5f58,#b3a69c);--rule:light-dark(#e6ddd5,#3a312c);--panel:light-dark(#faf5ef,#1d1816);--red:light-dark(#b3261e,#e5574c);--gold:#d9ad4a;--lacq:#1a1312}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+h1,h2{font-family:"Noto Serif TC","PMingLiU",serif;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.12;margin:0 0 14px;font-weight:900}
+h2{font-size:24px;line-height:1.3;margin:0 0 6px;font-weight:600}
+.lead{font-size:17px;max-width:46em;margin:0}
+.meta{color:var(--mute);font-size:14px;margin:0 0 10px}
+.ask{margin-top:18px;padding:14px 16px;border-left:4px solid var(--red);background:var(--panel);max-width:46em}
+.wall{background:var(--lacq);color:var(--gold)}
+.boards{display:flex;gap:clamp(14px,2.4vw,28px);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;justify-content:center}
+.item{flex:none;scroll-snap-align:center;display:flex;flex-direction:column;align-items:center;gap:10px}
+.pair{display:flex;gap:10px;flex-direction:row-reverse}
+.board{writing-mode:vertical-rl;font-family:"Noto Serif TC",serif;font-weight:900;font-size:clamp(17px,2vw,22px);letter-spacing:.12em;background:linear-gradient(#241a18,#120d0c);border:2px solid #6e5420;padding:14px 8px;border-radius:3px;box-shadow:inset 0 0 0 3px #120d0c,inset 0 0 0 4px #4d3a16}
+.plaque{writing-mode:horizontal-tb;font-family:"Noto Serif TC",serif;font-weight:900;font-size:clamp(20px,2.6vw,28px);letter-spacing:.18em;background:linear-gradient(#241a18,#120d0c);border:2px solid #6e5420;padding:10px 14px;border-radius:3px;box-shadow:inset 0 0 0 3px #120d0c,inset 0 0 0 4px #4d3a16}
+.hit{color:#fff;background:#b3261e;border-radius:2px}
+.cap{font-size:14px;color:#e9d9b4;text-align:center;max-width:12em;line-height:1.4}
+.cap b{display:block;color:#fff;font-size:15px}
+.note{color:#c9b68e;font-size:13px;text-align:center;margin:14px 0 0}
+section+section{border-top:1px solid var(--rule)}
+.sub{color:var(--mute);margin:0 0 16px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--rule)}
+th{font-size:14px;color:var(--mute);font-weight:700;border-bottom:2px solid var(--ink)}
+td.k{font-family:"Noto Serif TC",serif;font-weight:900;font-size:18px;white-space:nowrap}
+.star{color:var(--red);font-weight:700}
+.call{white-space:nowrap;font-variant-numeric:tabular-nums}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:14px 16px}
+.card h3{margin:0 0 4px;font-size:17px}
+.card p{margin:0;font-size:15px}
+.role{color:var(--red);font-size:14px;margin:0 0 6px}
+ol.time{list-style:none;padding:0;margin:0;display:grid;gap:0}
+ol.time li{display:grid;grid-template-columns:6.5em 1fr;gap:14px;padding:10px 0;border-bottom:1px solid var(--rule)}
+ol.time b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.vote{background:var(--panel)}
+.vote p{margin:0 0 6px;max-width:46em}
+@media(max-width:600px){table{font-size:14px}th,td{padding:8px 6px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{border:0;padding:3px 0;display:flow-root;padding-inline-start:5.5em}.stack td::before{content:attr(data-l);float:inline-start;width:5em;margin-inline-start:-5.5em;color:var(--mute);font-size:13px}.boards{justify-content:flex-start}ol.time li{grid-template-columns:5.5em 1fr}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band">
+<div class="wrap">
+<p class="meta">古代漢語文化知識　期末田野調查　第18組　剛滿十八歲～</p>
+<h1>提案：報告聚焦五則匾聯的典故，只查四本書加一套辭典</h1>
+<p class="lead">依老師的訪查規劃單，報告重點是「辨識文字與查詢典故」，不是介紹天德道院。建議從拍到的匾聯中挑出最有故事的五則深入查證，其他詞語用辭典或網站簡要說明。</p>
+<p class="ask"><b>請大家回覆：</b>同意這五則與分工嗎？有想換的匾聯或工作，直接在群組說。</p>
+</div>
+</header>
+
+<section class="band wall" aria-label="五則重點匾聯">
+<div class="wrap">
+<div class="boards" id="boards"></div>
+<p class="note">紅底字為要查證的詞語或嵌入的名稱。對聯以面對廟門為準，右為上聯、左為下聯。</p>
+</div>
+</section>
+
+<section class="band" id="picks">
+<div class="wrap">
+<h2>一、五則重點匾聯：每一則都有可以講的故事</h2>
+<p class="sub">排序即推薦程度，前兩則最適合在簡報中當重點。</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>匾聯</th><th>位置</th><th>要查的詞</th><th>為什麼選它</th></tr></thead>
+<tbody id="pickRows"></tbody>
+</table></div>
+</div>
+</section>
+
+<section class="band" id="books">
+<div class="wrap">
+<h2>二、紙本書：元智圖書館都有，總共五套</h2>
+<p class="sub">每本都要拍書封、版權頁、原文頁，並記下頁碼（跟期中作業一樣）。館藏已在元智館藏查詢系統確認，借閱前請再看一次在架狀態。</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>典故</th><th>要找的原文</th><th>建議用書</th><th>索書號</th><th>位置</th></tr></thead>
+<tbody id="bookRows"></tbody>
+</table></div>
+<p class="sub" style="margin-top:12px">參考書區的辭典通常不外借，請在館內拍照。</p>
+</div>
+</section>
+
+<section class="band" id="others">
+<div class="wrap">
+<h2>三、其他詞語用辭典或網站帶過就好</h2>
+<p class="sub">在報告中簡短說明出處即可，不必再借書。</p>
+<div class="grid" id="otherCards"></div>
+</div>
+</section>
+
+<section class="band" id="todo">
+<div class="wrap">
+<h2>四、分工建議：照規劃單上的角色</h2>
+<p class="sub">只是建議，大家可以互換。</p>
+<div class="grid" id="roleCards"></div>
+</div>
+</section>
+
+<section class="band" id="time">
+<div class="wrap">
+<h2>五、時程：1/9 前完成書面報告與簡報</h2>
+<ol class="time" id="steps"></ol>
+</div>
+</section>
+
+<section class="band vote">
+<div class="wrap">
+<p><b>需要大家決定的事</b></p>
+<p>1. 是否同意聚焦這五則匾聯？</p>
+<p>2. 分工是否 OK？</p>
+<p>3. 誰哪天可以回天德道院補拍與訪談？</p>
+</div>
+</section>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const mark=(t,hits)=>[...t].map((ch,i)=>hits.includes(i)?`<span class="hit">${esc(ch)}</span>`:esc(ch)).join('');
+
+const items=[
+ {kind:'pair',up:'三聖賜福萬物尊善傳孝道',dn:'清德賢靈神恩浩蕩仁慈祖',uh:[],dh:[6,7],title:'右側門聯',cap:'浩蕩：〈離騷〉貶義→今日褒義'},
+ {kind:'pair',up:'天上玄法神通廣大普四海',dn:'聖母慈心守護蓬萊傳千古',uh:[],dh:[6,7],title:'正門外側石柱聯',cap:'蓬萊：海上仙山→臺灣雅稱'},
+ {kind:'plaque',text:'天德道院',h:[0,1],title:'正門匾',cap:'天德：出自《周易‧乾》'},
+ {kind:'plaque',text:'瓣香湄洲',h:[0,1],title:'殿內匾',cap:'瓣香：禪林用語→敬承湄洲'},
+ {kind:'pair',up:'天賜玉旨救世人萬代民道',dn:'德福降臨滿眾信國泰安院',uh:[0,10],dh:[0,10],title:'正門門框聯',cap:'嵌字聯：首尾藏「天德道院」'}
+];
+document.getElementById('boards').innerHTML=items.map(it=>{
+ const art=it.kind==='pair'
+  ?`<div class="pair"><div class="board">${mark(it.up,it.uh)}</div><div class="board">${mark(it.dn,it.dh)}</div></div>`
+  :`<div class="plaque">${mark(it.text,it.h)}</div>`;
+ return `<div class="item">${art}<div class="cap"><b>${esc(it.title)}</b>${esc(it.cap)}</div></div>`;
+}).join('');
+
+const picks=[
+ ['★ 三聖賜福萬物尊善傳孝道／清德賢靈神恩浩蕩仁慈祖','右側門','浩蕩、孝道','「浩蕩」在〈離騷〉是批評君王恣意的貶義，到「神恩浩蕩」變成讚美，是最清楚的古今詞義變化，也能接上期中作業的主題。'],
+ ['★ 天上玄法神通廣大普四海／聖母慈心守護蓬萊傳千古','正門外側石柱','蓬萊、四海','「蓬萊」原是《史記》裡的海上仙山，現在成了臺灣的雅稱；媽祖是海神，「普四海」也一語雙關。'],
+ ['天德道院','正門匾','天德','廟名本身就有典故：《周易‧乾》「飛龍在天，乃位乎天德」。'],
+ ['瓣香湄洲','殿內門楣','瓣香、湄洲','「瓣香」是禪宗表示師承的用語，被借來說媽祖香火敬承湄洲祖廟，可接上碑文的分靈來歷。'],
+ ['天賜玉旨救世人萬代民道／德福降臨滿眾信國泰安院','正門門框','嵌字聯','首字「天德」、末字「道院」，首尾嵌入廟名；其他對聯也嵌了「天上聖母」「三清」，可作為形式特色一起講。']
+];
+document.getElementById('pickRows').innerHTML=picks.map(r=>`<tr><td class="k">${esc(r[0]).replace('★','<span class="star">★</span>')}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td>${esc(r[3])}</td></tr>`).join('');
+
+const books=[
+ ['浩蕩','〈離騷〉「怨靈脩之浩蕩兮，終不察夫民心」','新譯楚辭讀本（傅錫壬注譯）','832.1 8586','總館 中文圖書區'],
+ ['蓬萊','《史記‧秦始皇本紀》「海中有三神山，名曰蓬萊、方丈、瀛洲」','新譯史記（2008年版）','610.11 2437','總館 經典50專區'],
+ ['天德','《周易‧乾‧文言》「飛龍在天，乃位乎天德」','新譯易經讀本（郭建勳注譯）','121.12 8478','總館 中文圖書區等'],
+ ['瓣香','「瓣香」詞條（禪林拈香、陳師道詩句）','辭源（商務印書館）','802.3 8367','總館 參考書區'],
+ ['備用','任何詞語的出處與書證','漢語大詞典','802.3 8637','總館 參考書區']
+];
+document.getElementById('bookRows').innerHTML=books.map(r=>`<tr><td class="k">${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td class="call">${esc(r[3])}</td><td>${esc(r[4])}</td></tr>`).join('');
+
+const others=[
+ ['正殿龍柱聯','天上道禪惠蒼生廣被星輝／聖母祖師蔭萬物長生梵炁','蒼生、光被（《尚書》）；萬物、長生（《老子》）；嵌「天上聖母」'],
+ ['太上老君神龕聯','三元聖地顯神威／清府帝賜賢道行','三元、三清：道教概念；嵌「三清」'],
+ ['護國佑民','殿內賀匾，2022年臺南豐德教養院敬獻','媽祖歷代封號中的「護國」'],
+ ['可用工具','教育部《重編國語辭典修訂本》、中國哲學書電子化計劃（ctext.org）','查詢日期與網址要寫進參考資料']
+];
+document.getElementById('otherCards').innerHTML=others.map(c=>`<div class="card"><h3>${esc(c[0])}</h3><p style="font-family:'Noto Serif TC',serif;margin-bottom:6px">${esc(c[1])}</p><p style="color:var(--mute)">${esc(c[2])}</p></div>`).join('');
+
+const roles=[
+ ['呂捷','拍攝與記錄','回廟補拍：左側門聯（上次被擋住）、「瓣香湄洲」落款小字、沿革碑近拍（避開反光）。'],
+ ['馮璋蕊','文字抄錄與蒐集','匾聯抄錄表定稿，對照補拍照片逐字核對。'],
+ ['邱莘洧','統整資料','合併各部分成書面報告，製作簡報。'],
+ ['梁梅璃','調查與訪問','訪問廟方：對聯由誰撰寫？為什麼用嵌字？「如意媽」名稱由來？'],
+ ['李栯萱','典故查證與統整','到圖書館查上表五套書，拍書封、版權頁、原文頁並記頁碼。']
+];
+document.getElementById('roleCards').innerHTML=roles.map(r=>`<div class="card"><h3>${esc(r[0])}</h3><p class="role">${esc(r[1])}</p><p>${esc(r[2])}</p></div>`).join('');
+
+const steps=[
+ ['12/14 前','回廟補拍與訪談'],
+ ['12/21 前','圖書館查書、拍照、記頁碼'],
+ ['1/4 前','完成書面報告與簡報'],
+ ['1/5–1/8','修改與排練'],
+ ['1/9','繳交並上台報告']
+];
+document.getElementById('steps').innerHTML=steps.map(s=>`<li><b>${esc(s[0])}</b><span>${esc(s[1])}</span></li>`).join('');
+}
+</script>
+</body>
+</html>
